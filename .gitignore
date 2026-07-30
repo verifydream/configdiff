@@ -1,0 +1,5 @@
+configdiff
+*.exe
+*.db*
+build/
+vendor/
