@@ -1,7 +1,6 @@
 package diff
 
 import (
-	"fmt"
 	"strings"
 )
 
@@ -103,17 +102,4 @@ func containsAny(s string, substrs ...string) bool {
 		}
 	}
 	return false
-}
-
-func isTagBump(old, new string) bool {
-	oldParts := strings.SplitN(old, ":", 2)
-	newParts := strings.SplitN(new, ":", 2)
-	if len(oldParts) == 2 && len(newParts) == 2 {
-		return oldParts[0] == newParts[0]
-	}
-	return false
-}
-
-func SeverityString(s Severity) string {
-	return fmt.Sprintf("%v", s)
 }

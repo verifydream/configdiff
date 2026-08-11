@@ -61,16 +61,19 @@ Total: 3 changes (1 safe, 1 moderate, 1 BREAKING)
 
 ### Breaking Changes (🔴)
 - Volume mounts removed
-- Ports exposed/removed
+- Ports removed
 - `privileged: true` added
 - `cap_add`, `seccomp`, `apparmor` changes
 - `network_mode` modified
+- `restart`, `dns`, `extra_hosts` changes
 
 ### Moderate Changes (🟡)
+- Ports exposed/added
 - Image tag/version changes
 - Environment variable changes
 - Command/entrypoint modifications
 - `depends_on`, `replicas`, `resources` changes
+- Volume mounts added
 
 ### Safe Changes (🟢)
 - Key renaming (if values unchanged)
